@@ -1,0 +1,23 @@
+# Never commit secrets
+*.key
+*.pem
+id_*
+!*.pub
+*.ovpn
+*.kdbx
+.env
+secrets/
+private/
+
+# Never commit big files
+*.iso
+*.ova
+*.vdi
+*.vmdk
+*.qcow2
+
+# System junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.obsidian/workspace*
